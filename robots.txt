@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Vervang JOUW-GITHUB-NAAM door je GitHub-gebruikersnaam en goesta-website
+# door de naam van je repository (tenzij je een eigen domein koppelt).
+Sitemap: https://JOUW-GITHUB-NAAM.github.io/goesta-website/sitemap.xml
